@@ -1,0 +1,6 @@
+# BALLASTWORKS — never commit build outputs or local tooling state.
+node_modules/
+output/
+makefun-output/
+.DS_Store
+*.log
